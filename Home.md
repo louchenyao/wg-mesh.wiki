@@ -1,3 +1,3 @@
 Notes:
 
-- Routing a flow whose destination is a wan IP to a Wireguard tunnel may be implemented by marking this traffic via iptables. Be careful that iptables should also match the source IP by `-s LOCAL_IP`, to avoid route traffics incoming from other non-Wireguard devices. (It may not work because it does have the right source IP before getting matched and re-selecting the source IP.). (A similar but different case: https://serverfault.com/a/395245)
+- Routing a flow whose destination is a wan IP to a Wireguard tunnel may be implemented by marking this traffic via iptables. Be careful to not route traffics incoming from other non-Wireguard devices. For an outgoing flow, if it is the initiated connection, then iptbales rule should only match the destination IP, else it also matches the source IP. (A similar but different case: https://serverfault.com/a/395245)
