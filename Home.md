@@ -1,3 +1,3 @@
 Notes:
 
-- Routing a flow whose destination is a wan IP to a Wireguard tunnel may be implemented by marking this traffic via iptables. Be careful to not route traffics incoming from other non-Wireguard devices. For an outgoing flow, if it is the initiated connection, then iptbales rule should only match the destination IP, else it also matches the source IP. (A similar but different case: https://serverfault.com/a/395245)
+- The system uses `connmark` to track the connection originated from the local, so the connections from other non-wireguard devices will not be routed to the wireguard tunnel.
