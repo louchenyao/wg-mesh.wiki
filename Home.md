@@ -5,4 +5,4 @@ Internals:
 TODO:
 
 - [ ] Monitor the `freedns-go` and `any_proxy` and restart them in case of the crash
-- [ ] Automatically generate a test base network based on the namespace to verify the network configuration
+- [x] Automatically generate a test base network based on the namespace to verify the network configuration
