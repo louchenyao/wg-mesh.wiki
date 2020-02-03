@@ -4,5 +4,6 @@ Internals:
 
 TODO:
 
+- [ ] Figure out which condition will trigger the kernel bug that degrades the network performance when using BBR
+- [ ] Eliminate "TODO"s in the code.
 - [ ] Monitor the `freedns-go` and `any_proxy` and restart them in case of the crash
-- [x] Automatically generate a test base network based on the namespace to verify the network configuration
