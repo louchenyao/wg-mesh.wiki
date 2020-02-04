@@ -10,6 +10,8 @@ BBR allows the TCP quickly to bump the speed to the bandwidth limit resulted in 
 
 # TODO
 
+- [ ] Monitor `freedns-go` and `any_proxy` and restart them in case of the crash
 - [ ] Figure out what condition will trigger the kernel bug that degrades the network performance when using BBR
 - [ ] Eliminate "TODO"s in the code.
-- [ ] Monitor the `freedns-go` and `any_proxy` and restart them in case of the crash
+- [ ] Implement the deployment script. Integrate it into CI/CD.
+- [ ] Verify the validation/metrics in the mock network.
