@@ -12,7 +12,7 @@ BBR allows the TCP quickly to bump the speed to the bandwidth limit resulted in 
 
 - [ ] Monitor `freedns-go` and `any_proxy` and restart them in case of the crash
 - [ ] Now in some kernel versions, BBR may degrade the network performance. Try to identify those versions and automatically mask BBR configs. https://bbs.archlinux.org/viewtopic.php?id=234276
-- [ ] Rename the old `route_ipsetbundle_to_nat_gateway` to `output_to_nat_gateway` and add a new function called `lan_to_nat_gateway` for the LAN devices whose gateway is a `wg-mesh` `host`. So that it can bridge a physical router with the mesh network.
+- [ ] Add a new function `lan_to_nat_gateway` for the LAN devices whose gateway is a `wg-mesh` `host`. So that it can bridge a physical router with the mesh network.
 - [ ] Eliminate "TODO"s in the code.
 - [ ] Implement the deployment script. Integrate it into CI/CD.
 - [ ] Verify the validation/metrics in the mock network.
