@@ -10,6 +10,7 @@ BBR allows the TCP quickly to bump the speed to the bandwidth limit resulted in 
 
 # TODO
 
+- [ ] Increase the limit of numbers of file descriptors. Should we disable `any_proxy` by default?
 - [ ] Monitor `freedns-go` and `any_proxy` and restart them in case of the crash
 - [ ] Now in some kernel versions, BBR may degrade the network performance. Try to identify those versions and automatically mask BBR configs. https://bbs.archlinux.org/viewtopic.php?id=234276
 - [ ] Add a new function `lan_to_nat_gateway` for the LAN devices whose gateway is a `wg-mesh` `host`. So that it can bridge a physical router with the mesh network.
