@@ -17,3 +17,8 @@ BBR allows the TCP quickly to bump the speed to the bandwidth limit resulted in 
 - [ ] Eliminate "TODO"s in the code.
 - [ ] Implement the deployment script. Integrate it into CI/CD.
 - [ ] Verify the validation/metrics in the mock network.
+
+# BUG
+
+- [ ] go-any-proxy runs CPU at 100 percent on a Linux machine
+- [ ] The wg disconnects randomly on a Linux machine and does not reconnect
