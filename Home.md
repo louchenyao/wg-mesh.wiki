@@ -16,7 +16,7 @@ BBR allows the TCP quickly to bump the speed to the bandwidth limit resulted in 
 - [ ] Implement the deployment script. Integrate it into CI/CD.
 - [ ] Verify the validation/metrics in the mock network.
 
-## Known Issues
+# Known Issues
 
 - For some kernel versions, BBR degrades the network performance. See more https://bbs.archlinux.org/viewtopic.php?id=234276. It is fixed in the default kernel of Ubuntu 20.04.
 - go-any-proxy runs CPU at 100 percent on a Linux machine.
